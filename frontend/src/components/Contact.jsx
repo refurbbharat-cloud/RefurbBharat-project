@@ -62,15 +62,7 @@ const Contact = () => {
 
         </div>
 
-        <div className="contact-hero-decoration">
-          <div className="contact-circle contact-circle-one" />
-          <div className="contact-circle contact-circle-two" />
-          <div className="contact-decoration-card">
-            <MessageCircle size={34} />
-            <span>Customer Support</span>
-            <strong>We're happy to help!</strong>
-          </div>
-        </div>
+    
       </section>
 
       {/* Main Contact Section */}
