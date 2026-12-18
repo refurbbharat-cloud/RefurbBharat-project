@@ -1,0 +1,338 @@
+    .my-orders-page {
+    min-height: 80vh;
+    padding: 50px 7%;
+    background: #f7f9f8;
+    color: #1f2937;
+    font-family: inherit;
+    }
+
+    /* ===== Page Header ===== */
+    .my-orders-header {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 35px;
+    padding-bottom: 24px;
+    border-bottom: 1px solid #e5e7eb;
+    }
+
+    .my-orders-header > svg {
+    color: #16834a;
+    background: #e3f5e9;
+    padding: 12px;
+    width: 56px;
+    height: 56px;
+    border-radius: 16px;
+    }
+
+    .my-orders-header h1 {
+    margin: 0 0 6px;
+    font-size: 30px;
+    font-weight: 750;
+    letter-spacing: -0.8px;
+    color: #173b2a;
+    }
+
+    .my-orders-header p {
+    margin: 0;
+    font-size: 15px;
+    color: #6b7280;
+    line-height: 1.6;
+    }
+
+    /* ===== Orders List ===== */
+    .orders-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+    }
+
+    /* ===== Order Card ===== */
+    .order-card {
+    position: relative;
+    overflow: hidden;
+    padding: 25px;
+    background: #ffffff;
+    border: 1px solid #e3eae5;
+    border-radius: 18px;
+    box-shadow: 0 4px 14px rgba(25, 60, 40, 0.04);
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease,
+        border-color 0.3s ease;
+    animation: orderFadeIn 0.5s ease both;
+    }
+
+    .order-card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 4px;
+    height: 100%;
+    background: #16834a;
+    transform: scaleY(0);
+    transform-origin: bottom;
+    transition: transform 0.3s ease;
+    }
+
+    .order-card:hover {
+    transform: translateY(-5px);
+    border-color: #b8dfc5;
+    box-shadow: 0 14px 30px rgba(22, 131, 74, 0.10);
+    }
+
+    .order-card:hover::before {
+    transform: scaleY(1);
+    }
+
+    .order-card h3 {
+    margin: 0 0 20px;
+    color: #173b2a;
+    font-size: 19px;
+    font-weight: 700;
+    overflow-wrap: anywhere;
+    }
+
+    .order-card p {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    margin: 0;
+    padding: 13px 0;
+    color: #6b7280;
+    font-size: 14px;
+    border-top: 1px solid #f0f2f1;
+    }
+
+    .order-card p:last-child {
+    color: #374151;
+    }
+
+    .order-card p:last-child {
+    font-weight: 600;
+    }
+
+    .order-card p:last-child::after {
+    content: "";
+    }
+
+    /* ===== Order Status Badge ===== */
+    /* Add className="order-status" to the status paragraph in JSX. */
+    .order-card .order-status {
+    justify-content: flex-start;
+    flex-wrap: wrap;
+    border-top: none;
+    }
+
+    .order-status span {
+    display: inline-flex;
+    align-items: center;
+    padding: 6px 12px;
+    border-radius: 30px;
+    background: #e3f5e9;
+    color: #16713e;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.2px;
+    }
+
+    /* ===== Empty State ===== */
+    .orders-empty {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    max-width: 600px;
+    min-height: 360px;
+    margin: 30px auto;
+    padding: 45px 25px;
+    background: #ffffff;
+    border: 1px solid #e5eee8;
+    border-radius: 24px;
+    box-shadow: 0 8px 30px rgba(25, 60, 40, 0.04);
+    animation: orderFadeIn 0.5s ease both;
+    }
+
+    .orders-empty > svg {
+    box-sizing: content-box;
+    color: #16834a;
+    background: #e5f6eb;
+    padding: 22px;
+    border-radius: 50%;
+    margin-bottom: 20px;
+    transition: transform 0.35s ease;
+    }
+
+    .orders-empty:hover > svg {
+    transform: translateY(-5px) rotate(-5deg);
+    }
+
+    .orders-empty h2 {
+    margin: 0 0 12px;
+    color: #173b2a;
+    font-size: 25px;
+    font-weight: 750;
+    }
+
+    .orders-empty p {
+    max-width: 410px;
+    margin: 0 0 25px;
+    color: #6b7280;
+    font-size: 15px;
+    line-height: 1.8;
+    }
+
+    .order-products {
+        margin: 12px 0;
+        }
+
+        .order-products strong {
+        display: block;
+        margin-bottom: 6px;
+        }
+
+        .order-products p {
+        margin: 4px 0;
+        color: #444;
+        }
+    /* ===== Explore Products Button ===== */
+    .orders-shop-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 13px 25px;
+    background: #16834a;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 700;
+    border: 1px solid #16834a;
+    border-radius: 10px;
+    box-shadow: 0 5px 12px rgba(22, 131, 74, 0.16);
+    transition:
+        background 0.25s ease,
+        transform 0.25s ease,
+        box-shadow 0.25s ease;
+    }
+
+    .orders-shop-button:hover {
+    background: #0d6335;
+    border-color: #0d6335;
+    transform: translateY(-2px);
+    box-shadow: 0 9px 18px rgba(22, 131, 74, 0.22);
+    }
+
+    .orders-shop-button:active {
+    transform: scale(0.97);
+    }
+
+    .orders-shop-button:focus-visible {
+    outline: 3px solid #9ad7b1;
+    outline-offset: 4px;
+    }
+
+    /* ===== Animation ===== */
+    @keyframes orderFadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(12px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+    }
+
+    /* ===== Tablet ===== */
+    @media (max-width: 900px) {
+    .my-orders-page {
+        padding: 40px 5%;
+    }
+
+    .orders-list {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .order-card {
+        padding: 23px;
+    }
+    }
+
+    /* ===== Mobile ===== */
+    @media (max-width: 600px) {
+    .my-orders-page {
+        padding: 28px 16px;
+    }
+
+    .my-orders-header {
+        align-items: flex-start;
+        gap: 12px;
+        margin-bottom: 25px;
+        padding-bottom: 20px;
+    }
+
+    .my-orders-header > svg {
+        width: 44px;
+        height: 44px;
+        padding: 9px;
+        flex-shrink: 0;
+    }
+
+    .my-orders-header h1 {
+        font-size: 24px;
+    }
+
+    .my-orders-header p {
+        font-size: 13px;
+    }
+
+    .order-card {
+        padding: 20px;
+        border-radius: 15px;
+    }
+
+    .order-card h3 {
+        font-size: 17px;
+    }
+
+    .orders-empty {
+        min-height: 300px;
+        margin: 20px 0;
+        padding: 32px 20px;
+        border-radius: 18px;
+    }
+
+    .orders-empty h2 {
+        font-size: 22px;
+    }
+
+    .orders-empty p {
+        font-size: 14px;
+    }
+
+    .orders-shop-button {
+        width: 100%;
+        max-width: 280px;
+        box-sizing: border-box;
+    }
+    }
+
+    /* Respect reduced-motion preferences */
+    @media (prefers-reduced-motion: reduce) {
+    .order-card,
+    .orders-empty {
+        animation: none;
+    }
+
+    .order-card,
+    .order-card::before,
+    .orders-empty > svg,
+    .orders-shop-button {
+        transition: none;
+    }
+}

@@ -1,0 +1,620 @@
+
+/* =========================================
+   LAPTOP CARD
+========================================= */
+
+.laptop-card {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  height: 100%;
+  overflow: hidden;
+  background: #ffffff;
+  border: 1px solid #e9edf2;
+  border-radius: 14px;
+  box-shadow: 0 3px 14px rgba(20, 40, 70, 0.05);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .laptop-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 26px rgba(20, 40, 70, 0.12);
+  }
+}
+
+/* =========================================
+   LAPTOP IMAGE
+========================================= */
+
+.laptop-card-image {
+  position: relative;
+  width: 100%;
+  height: 230px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f8fafc;
+}
+
+.laptop-main-image,
+.laptop-hover-image {
+  width: 100%;
+  height: 100%;
+  padding: 10px;
+  object-fit: contain;
+  transition: opacity 0.35s ease, transform 0.35s ease;
+}
+
+.laptop-hover-image {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .laptop-card:hover .laptop-main-image {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+
+  .laptop-card:hover .laptop-hover-image {
+    opacity: 1;
+    transform: scale(1.04);
+  }
+}
+
+/* =========================================
+   CONDITION BADGE
+========================================= */
+
+.laptop-condition {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  z-index: 2;
+  padding: 6px 10px;
+  border-radius: 6px;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.laptop-condition.refurbished {
+  background: #fff3df;
+  color: #a96808;
+}
+
+.laptop-condition.new {
+  background: #e7f7ee;
+  color: #16804b;
+}
+
+/* =========================================
+   CARD CONTENT
+========================================= */
+
+.laptop-card-content {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-width: 0;
+  padding: 14px;
+}
+
+/* =========================================
+   CONDITION SELECTOR
+========================================= */
+
+.condition-toggle {
+  display: flex;
+  gap: 5px;
+  margin-bottom: 13px;
+  padding: 4px;
+  background: #f1f4f8;
+  border-radius: 8px;
+}
+
+.condition-toggle button {
+  flex: 1;
+  min-width: 0;
+  padding: 9px 5px;
+  border: none;
+  border-radius: 6px;
+  background: transparent;
+  color: #68768a;
+  font-size: 11px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease, color 0.2s ease, transform 0.2s ease;
+}
+
+.condition-toggle button.active {
+  background: #1769aa;
+  color: #ffffff;
+  box-shadow: 0 2px 6px rgba(23, 105, 170, 0.2);
+}
+
+.condition-toggle button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+/* =========================================
+   BRAND AND PRODUCT NAME
+========================================= */
+
+.laptop-brand {
+  margin-bottom: 5px;
+  color: #1769aa;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.laptop-product-name {
+  min-height: 39px;
+  margin: 0;
+  color: #1d3048;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+
+.laptop-product-category {
+  margin: 5px 0 10px;
+  color: #8792a1;
+  font-size: 11px;
+}
+
+/* =========================================
+   SPECIFICATIONS
+========================================= */
+
+.laptop-card-specs {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.laptop-spec {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  min-width: 0;
+  padding: 10px;
+  background: #f7f9fc;
+  border: 1px solid transparent;
+  border-radius: 8px;
+  transition: background 0.2s ease, border-color 0.2s ease;
+}
+
+.laptop-spec small {
+  color: #8792a1;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.4px;
+}
+
+.laptop-spec strong {
+  color: #33465e;
+  font-size: 11px;
+  overflow-wrap: anywhere;
+  line-height: 1.4;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .laptop-spec:hover {
+    background: #edf5fc;
+    border-color: #d6e7f7;
+  }
+}
+
+/* =========================================
+   PRICE
+========================================= */
+
+.laptop-card-price {
+  margin-top: 13px;
+  padding-top: 12px;
+  border-top: 1px solid #edf0f4;
+}
+
+.laptop-price-row {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 9px;
+}
+
+.laptop-current-price {
+  color: #172e49;
+  font-size: 21px;
+  font-weight: 750;
+}
+
+.laptop-original-price {
+  color: #98a2af;
+  font-size: 12px;
+}
+
+.laptop-gst {
+  display: block;
+  margin-top: 5px;
+  color: #8792a1;
+  font-size: 10px;
+}
+
+/* =========================================
+   QUANTITY SELECTOR
+========================================= */
+
+.laptop-quantity-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: 13px;
+  color: #65758a;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.quantity-controls {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 4px 7px;
+  border: 1px solid #e2e7ed;
+  border-radius: 7px;
+  background: #ffffff;
+}
+
+.quantity-controls button {
+  width: 27px;
+  height: 27px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  border-radius: 5px;
+  background: #f1f4f8;
+  color: #234365;
+  font-size: 17px;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.15s ease;
+}
+
+.quantity-controls button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.quantity-controls span {
+  min-width: 18px;
+  text-align: center;
+  color: #253b55;
+  font-size: 13px;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .quantity-controls button:hover:not(:disabled) {
+    background: #dcebf8;
+  }
+}
+
+/* =========================================
+   WARRANTY AND BENEFITS
+========================================= */
+
+.laptop-extra-info {
+  margin-top: 12px;
+  color: #47765d;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.laptop-benefits {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  margin-top: 8px;
+}
+
+.laptop-benefits span {
+  color: #718094;
+  font-size: 10px;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+/* =========================================
+   ACTION BUTTONS
+========================================= */
+
+.laptop-card-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: auto;
+  padding-top: 15px;
+}
+
+.laptop-view-button,
+.laptop-cart-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: 42px;
+  padding: 11px 8px;
+  border-radius: 7px;
+  font-size: 12px;
+  font-weight: 700;
+  text-align: center;
+  cursor: pointer;
+  text-decoration: none;
+  transition: background 0.2s ease, color 0.2s ease, transform 0.2s ease;
+}
+
+.laptop-view-button {
+  border: 1px solid #dce5ef;
+  background: #ffffff;
+  color: #31577c;
+}
+
+.laptop-cart-button {
+  border: 1px solid #1769aa;
+  background: #1769aa;
+  color: #ffffff;
+}
+
+.laptop-cart-button:disabled {
+  border-color: #aab5c1;
+  background: #aab5c1;
+  cursor: not-allowed;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .laptop-view-button:hover {
+    background: #f1f6fb;
+    border-color: #1769aa;
+  }
+
+  .laptop-cart-button:hover:not(:disabled) {
+    background: #10558d;
+    border-color: #10558d;
+  }
+}
+
+/* Keyboard accessibility */
+
+.laptop-card button:focus-visible,
+.laptop-card a:focus-visible {
+  outline: 3px solid rgba(23, 105, 170, 0.35);
+  outline-offset: 3px;
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 900px) {
+  .laptop-card-image {
+    height: 200px;
+  }
+
+  .laptop-card-content {
+    padding: 12px;
+  }
+}
+
+/* =========================================
+   MOBILE - HORIZONTAL PRODUCT SCROLL
+========================================= */
+
+@media (max-width: 600px) {
+
+  .laptop-products-section {
+    padding: 35px 0 45px;
+    overflow: hidden;
+  }
+
+  .laptop-shop-header {
+    padding: 0 16px;
+    margin-bottom: 20px;
+  }
+
+  .laptop-products-grid {
+    display: grid;
+    grid-auto-flow: column;
+    grid-auto-columns: 68%;
+    grid-template-columns: unset;
+    align-items: stretch;
+    gap: 14px;
+    width: 100%;
+    padding: 5px 16px 18px;
+    overflow-x: auto;
+    overflow-y: hidden;
+    scroll-snap-type: x mandatory;
+    scroll-padding-left: 16px;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+  }
+
+  .laptop-products-grid::-webkit-scrollbar {
+    display: none;
+  }
+
+  .laptop-products-grid > * {
+    width: 100%;
+    min-width: 0;
+    scroll-snap-align: start;
+  }
+
+  .laptop-card {
+    height: 100%;
+    border-radius: 12px;
+  }
+
+  .laptop-card-image {
+    height: 155px;
+  }
+
+  .laptop-main-image,
+  .laptop-hover-image {
+    padding: 8px;
+  }
+
+  .laptop-card-content {
+    padding: 11px;
+  }
+
+  .laptop-condition {
+    top: 9px;
+    left: 9px;
+    padding: 5px 8px;
+    font-size: 9px;
+  }
+
+  .condition-toggle {
+    margin-bottom: 10px;
+  }
+
+  .condition-toggle button {
+    min-height: 36px;
+    font-size: 10px;
+  }
+
+  .laptop-brand {
+    font-size: 10px;
+  }
+
+  .laptop-product-name {
+    min-height: 38px;
+    font-size: 13px;
+  }
+
+  .laptop-product-category {
+    font-size: 10px;
+  }
+
+  .laptop-card-specs {
+    gap: 7px;
+  }
+
+  .laptop-spec {
+    padding: 8px;
+  }
+
+  .laptop-spec small {
+    font-size: 8px;
+  }
+
+  .laptop-spec strong {
+    font-size: 10px;
+  }
+
+  .laptop-card-price {
+    margin-top: 10px;
+    padding-top: 9px;
+  }
+
+  .laptop-current-price {
+    font-size: 18px;
+  }
+
+  .laptop-original-price {
+    font-size: 10px;
+  }
+
+  .laptop-gst {
+    font-size: 9px;
+  }
+
+  .laptop-quantity-row {
+    margin-top: 10px;
+    font-size: 11px;
+  }
+
+  .quantity-controls {
+    gap: 8px;
+    padding: 3px 5px;
+  }
+
+  .quantity-controls button {
+    width: 27px;
+    height: 27px;
+  }
+
+  .laptop-extra-info {
+    font-size: 10px;
+  }
+
+  .laptop-benefits span {
+    font-size: 9px;
+  }
+
+  .laptop-card-actions {
+    gap: 7px;
+    padding-top: 12px;
+  }
+
+  .laptop-view-button,
+  .laptop-cart-button {
+    min-height: 39px;
+    padding: 9px 6px;
+    font-size: 10px;
+  }
+
+  /* Touch feedback */
+
+  .laptop-card button:active:not(:disabled),
+  .laptop-card a:active {
+    transform: scale(0.97);
+  }
+}
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 380px) {
+
+  .laptop-products-grid {
+    grid-auto-columns: 78%;
+    gap: 12px;
+  }
+
+  .laptop-card-image {
+    height: 145px;
+  }
+
+  .laptop-card-content {
+    padding: 10px;
+  }
+
+  .laptop-current-price {
+    font-size: 17px;
+  }
+
+  .laptop-product-name {
+    font-size: 12px;
+  }
+}
+
+/* =========================================
+   REDUCED MOTION
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .laptop-card,
+  .laptop-card *,
+  .laptop-card *::before,
+  .laptop-card *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

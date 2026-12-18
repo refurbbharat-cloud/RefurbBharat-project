@@ -1,0 +1,146 @@
+
+/* =========================
+   CATEGORY SECTION
+========================= */
+
+.category-section {
+  width: 100%;
+  padding: 25px 30px 40px;
+  background: #ffffff;
+  box-sizing: border-box;
+}
+
+.category-heading {
+  font-family: 'Poppins', sans-serif;
+  font-size: 28px;
+  font-weight: 700;
+  color: #202b38;
+  margin: 0 0 22px;
+}
+
+/* =========================
+   CATEGORY GRID
+========================= */
+
+.category-grid {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 20px;
+  width: 100%;
+}
+
+/* =========================
+   CATEGORY CARD
+========================= */
+
+.category-item {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  text-decoration: none;
+  color: #202b38;
+  cursor: pointer;
+}
+
+/* =========================
+   IMAGE BOX
+========================= */
+
+.category-image-box {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  background: #eeeeee;
+  border-radius: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  box-sizing: border-box;
+  transition: transform 0.3s ease,
+              box-shadow 0.3s ease;
+}
+
+.category-image {
+  width: 85%;
+  height: 85%;
+  object-fit: contain;
+  object-position: center;
+  transition: transform 0.4s ease;
+}
+
+/* =========================
+   CATEGORY NAME
+========================= */
+
+.category-name {
+  margin: 12px 0 0;
+  font-family: 'Poppins', sans-serif;
+  font-size: 16px;
+  font-weight: 500;
+  color: #202b38;
+  text-align: left;
+}
+
+/* =========================
+   HOVER EFFECT
+========================= */
+
+.category-item:hover .category-image-box {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+.category-item:hover .category-image {
+  transform: scale(1.07);
+}
+
+.category-item:hover .category-name {
+  color: #319c51;
+}
+
+/* =========================
+   TABLET
+========================= */
+
+@media (max-width: 1000px) {
+  .category-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+  }
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 600px) {
+  .category-section {
+    padding: 20px 15px 30px;
+  }
+
+  .category-heading {
+    font-size: 22px;
+    margin-bottom: 18px;
+  }
+
+  .category-grid {
+    display: flex;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    gap: 15px;
+    padding-bottom: 12px;
+  }
+
+  .category-item {
+    flex: 0 0 165px;
+  }
+
+  .category-image-box {
+    border-radius: 15px;
+  }
+
+  .category-name {
+    font-size: 14px;
+    margin-top: 10px;
+  }
+}

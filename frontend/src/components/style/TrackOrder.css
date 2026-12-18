@@ -1,0 +1,412 @@
+/* ================================
+   TRACK ORDER PAGE
+================================ */
+
+.track-order-page {
+  min-height: 100vh;
+  padding: 70px 20px;
+  background: #f7f8f6;
+  font-family: "Poppins", sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  box-sizing: border-box;
+}
+
+/* ================================
+   MAIN CONTAINER
+================================ */
+
+.track-order-container {
+  width: 100%;
+  max-width: 850px;
+  background: #ffffff;
+  border-radius: 20px;
+  padding: 45px;
+  box-shadow: 0 10px 35px rgba(0, 0, 0, 0.08);
+  box-sizing: border-box;
+}
+
+/* ================================
+   HEADER
+================================ */
+
+.track-order-header {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.track-order-header span {
+  display: inline-block;
+  margin-bottom: 10px;
+  color: #58a942;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.track-order-header h1 {
+  margin: 0;
+  color: #171717;
+  font-size: 34px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.track-order-header p {
+  margin: 12px auto 0;
+  max-width: 520px;
+  color: #777;
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+/* ================================
+   FORM
+================================ */
+
+.track-order-form {
+  width: 100%;
+}
+
+.track-order-form label {
+  display: block;
+  margin-bottom: 9px;
+  color: #222;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.track-input-group {
+  width: 100%;
+  display: flex;
+  gap: 12px;
+}
+
+.track-input-group input {
+  flex: 1;
+  min-width: 0;
+  height: 52px;
+  padding: 0 16px;
+  border: 1px solid #dcdcdc;
+  border-radius: 9px;
+  outline: none;
+  background: #fff;
+  color: #222;
+  font-family: "Poppins", sans-serif;
+  font-size: 14px;
+  box-sizing: border-box;
+  transition: 0.25s ease;
+}
+
+.track-input-group input::placeholder {
+  color: #aaa;
+}
+
+.track-input-group input:focus {
+  border-color: #58a942;
+  box-shadow: 0 0 0 3px rgba(88, 169, 66, 0.12);
+}
+
+.track-input-group button {
+  height: 52px;
+  padding: 0 28px;
+  border: none;
+  border-radius: 9px;
+  background: #58a942;
+  color: #ffffff;
+  font-family: "Poppins", sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: all 0.25s ease;
+}
+
+.track-input-group button:hover {
+  background: #478d35;
+  transform: translateY(-1px);
+  box-shadow: 0 6px 15px rgba(88, 169, 66, 0.22);
+}
+
+.track-input-group button:active {
+  transform: translateY(0);
+}
+
+/* ================================
+   ERROR MESSAGE
+================================ */
+
+.track-error {
+  margin-top: 20px;
+  padding: 13px 16px;
+  border-radius: 8px;
+  border: 1px solid #f1caca;
+  background: #fff3f3;
+  color: #d43838;
+  font-size: 14px;
+  text-align: center;
+}
+
+/* ================================
+   ORDER STATUS CARD
+================================ */
+
+.order-status-card {
+  margin-top: 35px;
+  padding: 28px;
+  border: 1px solid #e7e7e7;
+  border-radius: 15px;
+  background: #fff;
+  box-sizing: border-box;
+}
+
+/* ================================
+   ORDER TOP
+================================ */
+
+.order-status-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  padding-bottom: 25px;
+  border-bottom: 1px solid #eeeeee;
+}
+
+.order-status-top div:first-child {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.order-status-top span {
+  color: #888;
+  font-size: 12px;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.7px;
+}
+
+.order-status-top strong {
+  color: #171717;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+/* ================================
+   STATUS BADGE
+================================ */
+
+.status-badge {
+  padding: 8px 15px;
+  border-radius: 30px;
+  background: #eaf7e6;
+  color: #4b9638;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: capitalize;
+  white-space: nowrap;
+}
+
+/* ================================
+   STATUS TIMELINE
+================================ */
+
+.order-status-line {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  margin-top: 35px;
+}
+
+/* Horizontal line */
+
+.order-status-line::before {
+  content: "";
+  position: absolute;
+  top: 16px;
+  left: 12%;
+  right: 12%;
+  height: 2px;
+  background: #e3e3e3;
+  z-index: 0;
+}
+
+/* ================================
+   STATUS STEP
+================================ */
+
+.status-step {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  text-align: center;
+}
+
+.status-circle {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: #eeeeee;
+  color: #999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 13px;
+  font-weight: 700;
+  border: 4px solid #ffffff;
+  box-sizing: border-box;
+  transition: all 0.3s ease;
+}
+
+.status-step span {
+  color: #888;
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 1.4;
+}
+
+/* Active step */
+
+.status-step.active .status-circle {
+  background: #58a942;
+  color: #ffffff;
+  box-shadow: 0 0 0 3px rgba(88, 169, 66, 0.12);
+}
+
+.status-step.active span {
+  color: #222;
+  font-weight: 600;
+}
+
+/* ================================
+   TABLET
+================================ */
+
+@media (max-width: 768px) {
+  .track-order-page {
+    padding: 45px 16px;
+  }
+
+  .track-order-container {
+    padding: 35px 25px;
+    border-radius: 16px;
+  }
+
+  .track-order-header h1 {
+    font-size: 30px;
+  }
+
+  .order-status-card {
+    padding: 23px 18px;
+  }
+}
+
+/* ================================
+   MOBILE
+================================ */
+
+@media (max-width: 600px) {
+  .track-order-page {
+    padding: 30px 12px;
+  }
+
+  .track-order-container {
+    padding: 28px 18px;
+    border-radius: 14px;
+  }
+
+  .track-order-header {
+    margin-bottom: 28px;
+  }
+
+  .track-order-header h1 {
+    font-size: 26px;
+  }
+
+  .track-order-header p {
+    font-size: 13px;
+  }
+
+  .track-input-group {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .track-input-group input,
+  .track-input-group button {
+    width: 100%;
+    height: 50px;
+  }
+
+  .track-input-group button {
+    padding: 0 20px;
+  }
+
+  .order-status-top {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .order-status-card {
+    margin-top: 28px;
+  }
+
+  .order-status-line {
+    grid-template-columns: 1fr;
+    gap: 24px;
+    margin-top: 30px;
+  }
+
+  .order-status-line::before {
+    top: 17px;
+    bottom: 17px;
+    left: 16px;
+    right: auto;
+    width: 2px;
+    height: auto;
+  }
+
+  .status-step {
+    flex-direction: row;
+    justify-content: flex-start;
+    text-align: left;
+    gap: 12px;
+  }
+
+  .status-step span {
+    font-size: 13px;
+  }
+
+  .status-circle {
+    flex-shrink: 0;
+  }
+}
+
+/* ================================
+   SMALL MOBILE
+================================ */
+
+@media (max-width: 400px) {
+  .track-order-header h1 {
+    font-size: 23px;
+  }
+
+  .track-order-container {
+    padding: 25px 15px;
+  }
+
+  .order-status-card {
+    padding: 20px 15px;
+  }
+
+  .status-step span {
+    font-size: 12px;
+  }
+}
