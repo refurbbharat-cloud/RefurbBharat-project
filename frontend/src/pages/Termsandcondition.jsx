@@ -92,7 +92,7 @@
                 <Headphones size={23} />
                 <h3>Need help?</h3>
                 <p>Contact our support team for questions about your order.</p>
-                <a href="mailto:[refurbbharat@gmail.com]">Contact support</a>
+                <a href="mailto:sales@refurbbharat.com">Contact support</a>
             </div>
             </aside>
 

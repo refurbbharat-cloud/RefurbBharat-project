@@ -93,7 +93,7 @@ const Contact = () => {
               </span>
               <span>
                 <small>Email Us</small>
-                <strong>refurbbharat@gmail.com</strong>
+                <strong>sales@refurbbharat.com</strong>
               </span>
             </a>
 
