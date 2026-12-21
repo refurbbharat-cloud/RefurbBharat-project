@@ -84,13 +84,10 @@ const SellProduct = () => {
                 </div>
 
                 <div className="seller-hero-visual">
-                    <div className="hero-floating-card">
-                        <span className="hero-card-icon">🛍️</span>
-                        <div>
-                            <strong>Seller Marketplace</strong>
-                            <p>Explore available listings</p>
-                        </div>
-                    </div>
+                    <img 
+                    src="../../public/namaste pose.png"
+                    alt="namaste"
+                    />
                 </div>
 
             </section>

@@ -16,7 +16,6 @@ import PaymentSuccess from './pages/PaymentSuccess';
 import LaptopDetails from './pages/LaptopDetails';
 import TrackOrder from './pages/TrackOrder';
 import Footer from './components/Footer';
-// import Contact from './components/Contact';
 import Contact from './components/Contact';
 import About from './pages/About';
 import PrivacyPolicy from './pages/PrivacyPolicy';
@@ -24,7 +23,7 @@ import MyOrders from './pages/MyOrder';
 import TermsAndConditions from './pages/Termsandcondition';
 import ForgotPassword from './components/forgotPassword';
 import ResetPassword from './pages/resetPassword';
-import SellProduct from './components/sellProduct';
+import SellProduct from './components/SellProduct';
 import SellerProductDetails from './components/SellerProductDetails';
 
 const App = () => {
