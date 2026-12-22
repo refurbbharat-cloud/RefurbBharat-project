@@ -1,5 +1,5 @@
 import ProductCard from "./ProductCard";
-import "./style/ProductSection.css";
+import "./style/productSection.css";
 
 const ProductSection = ({ title, products, viewAllLink }) => {
     return (
